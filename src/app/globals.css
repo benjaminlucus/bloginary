@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+    --bgcolor: white;
+    --textColor: black;
+    --softBgColor: #f0f0f0;
+    --softTextColor: #626262;
+}
+.dark {
+    --bgcolor: #0f1728;
+    --textColor: #ddd;
+    --softBgColor: #1f273a;
+    --softTextColor: #a6a6a6;
+}
+
+
+.main {
+    background-color: var(--bgcolor);
+    color: var(--textColor);
+    
+}
+
+.button {
+    background-color: var(--textColor);
+    color: var(--bgcolor);
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
